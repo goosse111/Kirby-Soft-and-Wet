@@ -1,0 +1,29 @@
+{
+  "$GMSound":"v2",
+  "%Name":"mus_KSW_StationSquare",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":1,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":194.13333,
+  "exportDir":"",
+  "name":"mus_KSW_StationSquare",
+  "parent":{
+    "name":"Misc",
+    "path":"folders/Kirby ~ Soft & Wet/Music/Misc.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"mus_KSW_StationSquare.ogg",
+  "tags":[
+    "Music",
+  ],
+  "volume":1.0,
+}

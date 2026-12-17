@@ -89,6 +89,7 @@ function scr_KSW_SetMusic()
 	scr_KSW_AddMusic("lake","Lake","Pokemon Diamond - Pearl",KSW_Phases.none,mus_KSW_Stars,5.66);
 	scr_KSW_AddMusic("day1","Day 1","Red Velvet",KSW_Phases.none,mus_KSW_Day1);
 	scr_KSW_AddMusic("milesShop","Miles Shop","Kirby Air Riders",KSW_Phases.none,mus_KSW_Aquarium,0.505);
+	scr_KSW_AddMusic("stationSquare","Station Square","Sonic Adventure",KSW_Phases.none,mus_KSW_StationSquare);
 	#endregion
     
 	#region Custom
